@@ -1,5 +1,5 @@
 **Resumo:** Este caso de uso tem como objetivo a criação de um animal.  
-**Tipo:** Concreto
+**Tipo:** Concreto  
 **Ator:**  Usuário
 
 * _Primário_: Usuário
