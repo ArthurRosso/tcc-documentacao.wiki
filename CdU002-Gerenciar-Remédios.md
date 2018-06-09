@@ -21,14 +21,14 @@ A1.3. Retorna ao P2.
 
 ### A2. Deletar remédio 
 
-A2.1. Em P2 o usuário resolve deletar um remédio.
-A2.2. O sistema apaga o remédio selecionado.
-A2.3. Retorna ao P2.
+A2.1. Em P2 o usuário resolve deletar um remédio.  
+A2.2. O sistema apaga o remédio selecionado.  
+A2.3. Retorna ao P2.  
 
 ### A3. Editar remédio  
 
-A3.1. Em P2 o usuário decide editar um remédio.
-A3.2. O sistema apresenta a tela de editar remédio.
-A3.3. O usuário insere as novas informações do remédio.
-A3.4. O sistema salva essas informações.
-A3.5. Retorna ao P2.
+A3.1. Em P2 o usuário decide editar um remédio.  
+A3.2. O sistema apresenta a tela de editar remédio.  
+A3.3. O usuário insere as novas informações do remédio.  
+A3.4. O sistema salva essas informações.  
+A3.5. Retorna ao P2.  
