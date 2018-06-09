@@ -1,4 +1,4 @@
-**Resumo:** Este caso de uso tem como objetivo a criação de um remédio.  
+**Resumo:** Este caso de uso tem como objetivo o CRUD de um remédio.  
 **Tipo:** Concreto  
 **Ator:**  Usuário
 
