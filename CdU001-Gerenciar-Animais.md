@@ -1,4 +1,4 @@
-**Resumo:** Este caso de uso tem como objetivo a criação de um animal.  
+**Resumo:** Este caso de uso tem como objetivo o CRUD de um animal.  
 **Tipo:** Concreto  
 **Ator:**  Usuário
 
